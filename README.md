@@ -1,0 +1,2 @@
+# ocaml-practice
+Learning OCaml
